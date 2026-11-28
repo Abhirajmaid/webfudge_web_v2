@@ -10,6 +10,7 @@ export default function sitemap() {
     { path: "/services", priority: 0.9, changeFrequency: "weekly" },
     { path: "/blogs", priority: 0.8, changeFrequency: "weekly" },
     { path: "/case-studies", priority: 0.8, changeFrequency: "weekly" },
+    { path: "/industries", priority: 0.8, changeFrequency: "weekly" },
     { path: "/contact", priority: 0.9, changeFrequency: "monthly" },
     { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },

@@ -9,6 +9,7 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services", arrow: true },
   { label: "Case Studies", href: "/case-studies" },
+  { label: "Industries", href: "/industries" },
   // { label: "Pricing", href: "/pricing" },
   { label: "About Us", href: "/about" },
   // { label: "Resources", href: "/blogs", arrow: true },

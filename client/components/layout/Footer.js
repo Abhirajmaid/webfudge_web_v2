@@ -16,6 +16,7 @@ const SERVICES = SERVICES_MENU.map((group) => group.title);
 
 const QUICK_LINKS = [
   { label: "Case Studies", href: "/case-studies" },
+  { label: "Industries", href: "/industries" },
   { label: "Services", href: "/services" },
   { label: "Blog", href: "/blogs" },
   { label: "About", href: "/about" },
