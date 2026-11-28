@@ -1,6 +1,75 @@
 export const clients = [
     {
+        id: 26,
+        industry: "modular",
+        title: "Avisa Decor Performance Marketing",
+        fav: true,
+        link: "https://www.behance.net/gallery/259150841/Avisa-Decor-Performance-Marketing-Ad-Creatives",
+        img_url: "/images/clients/avisa/cover.jpg",
+        project_imgs: [],
+        short_des: "Full-funnel Meta campaigns for Avisa Decor, a Pune furniture brand — 291 leads and 1.5M people reached, with leads as low as ₹75.",
+        services_offered: [
+            "Performance Marketing",
+            "Lead Generation",
+            "Paid Social",
+            "Ad Creatives",
+            "Retargeting",
+        ],
+        key_highlights: [
+            "291 leads generated through Meta lead forms (Aug–Nov 2026)",
+            "1.5M people reached across Pune from 4.8M impressions",
+            "Retargeting delivered leads at ₹75, about 38% cheaper than cold lead-gen",
+        ],
+        introduction: "Avisa Decor needed a steady flow of qualified furniture enquiries in Pune, from a considered purchase with a long decision cycle.",
+        solution_offered: "We ran a full-funnel Meta plan: reel-led awareness, separate lead-gen campaigns for modular and movable furniture, and retargeting of warm audiences — optimised on cost per lead.",
+    },
+    {
+        id: 25,
+        industry: "ev",
+        title: "PositiEV Mobility Website",
+        fav: true,
+        link: "https://www.behance.net/gallery/259150341/PositiEV-Mobility-EV-Asset-Backend-Website-Design",
+        img_url: "/images/clients/positiev/cover.jpg",
+        project_imgs: [],
+        short_des: "Website for PositiEV Mobility, India's integrated EV distribution, leasing and maintenance platform.",
+        services_offered: [
+            "Website Development",
+            "UI/UX Design",
+            "Responsive Design",
+        ],
+        key_highlights: [
+            "Audience-first journeys for OEMs, dealers, NBFCs and fleets",
+            "Clear solution architecture and ecosystem diagram",
+            "Stage-by-stage growth roadmap and market-opportunity stats",
+        ],
+        introduction: "PositiEV Mobility needed one website to explain a multi-sided EV leasing and distribution model to four very different audiences.",
+        solution_offered: "We designed audience-first entry points, a six-solution grid, an OEM-PvMo-Dealer ecosystem view and a growth roadmap in a confident navy-and-orange system.",
+    },
+    {
+        id: 24,
+        industry: "ev",
+        title: "BikeWo Website",
+        fav: true,
+        link: "https://www.behance.net/gallery/259150389/BikeWo-Electrifying-India-Website-Design",
+        img_url: "/images/clients/bikewo/cover.jpg",
+        project_imgs: [],
+        short_des: "Corporate website for BikeWo, an NSE-listed EV logistics, leasing and energy platform.",
+        services_offered: [
+            "Website Development",
+            "UI/UX Design",
+            "Investor Pages",
+        ],
+        key_highlights: [
+            "Interactive ecosystem: vehicles, leasing, charging, service and supply",
+            "Five business divisions presented as one operating model",
+            "Dedicated investor hub for reports, prospectus and notices",
+        ],
+        introduction: "BikeWo needed a credible, investor-ready home for a full-stack EV infrastructure business spanning five divisions.",
+        solution_offered: "We designed a cinematic hero, an interactive ecosystem diagram, numbered business cards and an investor section on an indigo-and-green system.",
+    },
+    {
         id: 20,
+        industry: "fashion",
         title: "Wiggle Logo and Branding",
         fav: true,
         link: "https://www.behance.net/gallery/246969697/Wiggle-A-Soft-Confident-Brand-Identity-for-Women-brand",
@@ -24,6 +93,7 @@ export const clients = [
     },
     {
         id: 21,
+        industry: "fashion",
         title: "Topee Logo and Branding",
         fav: true,
         link: "https://www.behance.net/gallery/246968025/Topee-Minimalist-Branding-for-a-Lifestyle-Brand",
@@ -50,6 +120,7 @@ export const clients = [
 
     {
         id: 22,
+        industry: "ev",
         title: "EVI Performance Marketing",
         fav: true,
         link: "https://www.behance.net/gallery/250143065/EVI-Performance-Marketing",
@@ -74,6 +145,7 @@ export const clients = [
 
     {
         id: 9,
+        industry: "ev",
         title: "Xtrawrkx Website",
         fav: true,
         link: "https://www.behance.net/gallery/247017161/Xtrawrkx-Business-Consulting-Website-Experience",
@@ -104,6 +176,7 @@ export const clients = [
     },
     {
         id: 23,
+        industry: "modular",
         title: "Shambhala Performance Marketing",
         fav: true,
         link: "https://www.behance.net/gallery/250085895/Shambhala-Performance-Marketing?share=1",
@@ -127,6 +200,7 @@ export const clients = [
     },
     {
         id: 19,
+        industry: "real-estate",
         title: "Yashraj Group Website",
         fav: true,
         link: "https://www.behance.net/gallery/247016833/Yashraj-Infrastructure-Corporate-Website-UIUX-Design",
@@ -151,6 +225,7 @@ export const clients = [
 
     {
         id: 1,
+        industry: "ev",
         title: "XSOS 2025",
         fav: true,
         link: "https://www.behance.net/gallery/221875125/Creatives-design-for-Consultant-company-event-Xtrawrkx",
@@ -186,6 +261,7 @@ export const clients = [
     },
     {
         id: 8,
+        industry: "ev",
         title: "Xtrawrkx Manufacturing Businesses",
         link: "https://www.behance.net/gallery/247017045/Xtrawrkx-Manufacturing-Business-Management-Platform",
         img_url: "/images/clients/xmb/xmb_mockup.png",
@@ -216,6 +292,7 @@ export const clients = [
 
     {
         id: 2,
+        industry: "other",
         title: "Plantozone Green India Website",
         fav: true,
         img_url: "/images/clients/planto/plantozone_mockup.png",
@@ -236,6 +313,7 @@ export const clients = [
     },
     {
         id: 5,
+        industry: "other",
         title: "Mukund Maid Jewellers Website",
         fav: true,
         link: "https://www.behance.net/gallery/214093351/MMJ-E-commerce-website",
@@ -267,6 +345,7 @@ export const clients = [
     },
     {
         id: 51,
+        industry: "other",
         title: "Branding and Logo Design for Mukund Maid Jewellers",
         link: "https://www.behance.net/gallery/223917427/MMJ-Strategic-Branding-Identity-Design",
         img_url: "/images/clients/mmj/mmj2.webp",
@@ -299,6 +378,7 @@ export const clients = [
     },
     {
         id: 6,
+        industry: "ngo",
         title: "Branding and Logo Design for Sahayata NGO",
         img_url: "/images/clients/sahayata/sahayata.webp",
         project_imgs: [
@@ -326,6 +406,7 @@ export const clients = [
     },
     {
         id: 10,
+        industry: "ev",
         title: "XSOS Logo",
         fav: true,
         img_url: "/images/clients/xsos/Frame 19.webp",
@@ -358,6 +439,7 @@ export const clients = [
 
     {
         id: 13,
+        industry: "ev",
         title: "EVI (Greenways Mobility) Branding & Logo",
         fav: true,
         img_url: "https://res.cloudinary.com/doguvqxgl/image/upload/v1765037904/Greenways/poster_1_qnjiky.jpg",
@@ -380,6 +462,7 @@ export const clients = [
     },
     {
         id: 12,
+        industry: "other",
         title: "Plantozone Social Media Management",
         img_url: "https://res.cloudinary.com/doguvqxgl/image/upload/v1765110330/Plantozone/Untitled_design_i0khrl.png",
         project_imgs: [
@@ -404,6 +487,7 @@ export const clients = [
 
     {
         id: 14,
+        industry: "fashion",
         title: "Abshan Logo and Branding",
         fav: true,
         link: "https://www.behance.net/gallery/214094333/Logo-design-for-Abshan-(A-clothing-brand)",
@@ -434,6 +518,7 @@ export const clients = [
 
     {
         id: 18,
+        industry: "other",
         title: "Pratik Agrawal Logo and Branding",
         fav: true,
         img_url: "https://res.cloudinary.com/doguvqxgl/image/upload/v1765044417/PA/Frame_29_fv8toy.png",
@@ -465,3 +550,12 @@ export const clients = [
 
 
 ];
+
+export const INDUSTRY_LABELS = {
+    ev: "EV & Mobility",
+    modular: "Modular",
+    "real-estate": "Real Estate",
+    fashion: "Fashion & Lifestyle",
+    ngo: "NGO",
+    other: "Other",
+};
