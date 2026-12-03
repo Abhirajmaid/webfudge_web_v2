@@ -126,13 +126,11 @@ export default function Hero({
               variants={fadeUp}
               className="mt-8 text-4xl sm:text-5xl lg:text-[4.75rem] leading-[1.05] tracking-tight text-neutral-950"
             >
-              <span className="font-semibold">Premium </span>
-              <span className="font-serif italic font-normal">UX-Led Products</span>
+              <span className="font-semibold">Grow with </span>
+              <span className="font-serif italic font-normal">performance marketing.</span>
               <br />
-              <span className="font-semibold">Design &amp; Engineering Partner</span>
-              <br />
-              <span className="font-semibold">For </span>
-              <span className="font-semibold text-primary">Business Growth.</span>
+              <span className="font-semibold">Scale with </span>
+              <span className="font-semibold text-primary">custom tech.</span>
             </motion.h1>
 
             <motion.p

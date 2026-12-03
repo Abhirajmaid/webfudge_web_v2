@@ -64,6 +64,26 @@ export const industries = [
         behance:
           "https://www.behance.net/gallery/247017045/Xtrawrkx-Manufacturing-Business-Management-Platform",
       },
+      {
+        client: "XSOS",
+        title: "XSOS — Summit on Summits Logo & Brand",
+        summary:
+          "Logo and event identity for Xtrawrkx's Summit on Summits, an EV and manufacturing summit: badges, banners, apparel and screens.",
+        services: ["Logo Design", "Event Branding", "Brand Identity"],
+        image: "/images/clients/xsos/web-cover.jpg",
+        behance:
+          "https://www.behance.net/gallery/259403755/XSOS-Summit-on-Summits-Logo-Event-Brand-Identity",
+      },
+      {
+        client: "XSOS",
+        title: "XSOS 2025 — Event Design & Branding",
+        summary:
+          "Visual system for the Xtrawrkx Summit, an EV and manufacturing summit: ID cards, banners, sunboards and stage graphics.",
+        services: ["Event Branding", "Graphic Design", "Logo Design"],
+        image: "/images/clients/xsos/Frame 19.webp",
+        behance:
+          "https://www.behance.net/gallery/221875125/Creatives-design-for-Consultant-company-event-Xtrawrkx",
+      },
     ],
   },
   {
@@ -76,16 +96,16 @@ export const industries = [
         title: "Shambhala Performance Marketing",
         summary: "Paid campaigns, structured testing and lead-quality optimization.",
         services: ["Performance Marketing", "Paid Social", "Analytics"],
-        image: "/images/clients/shambhala/1.png",
+        image: "/images/clients/shambhala/web-cover.jpg",
         behance: "https://www.behance.net/gallery/250085895/Shambhala-Performance-Marketing",
       },
       {
         client: "Avisa",
         title: "Avisa Decor — Performance Marketing",
         summary:
-          "Full-funnel Meta campaigns for a Pune furniture brand: 291 leads and 1.5M people reached, with leads as low as ₹75.",
+          "Full-funnel Meta campaigns for a Pune furniture brand: 1.5M people reached at a ₹2.09 CPM, with leads as low as ₹75.",
         services: ["Performance Marketing", "Lead Generation", "Ad Creatives"],
-        image: "/images/clients/avisa/cover.jpg",
+        image: "/images/clients/avisa/web-cover.jpg",
         behance:
           "https://www.behance.net/gallery/259150841/Avisa-Decor-Performance-Marketing-Ad-Creatives",
       },
@@ -134,6 +154,30 @@ export const industries = [
     ],
   },
   {
+    slug: "jewellery",
+    name: "Jewellery",
+    blurb: "Heritage and fine-jewellery brands that need a premium look online and on the shelf.",
+    projects: [
+      {
+        client: "MMJ",
+        title: "Mukund Maid Jewellers — E-commerce Website",
+        summary:
+          "Responsive e-commerce site on a Strapi CMS with secure payments, built to scale to 500K+ monthly visitors.",
+        services: ["Website Design", "E-commerce", "Development"],
+        image: "/images/clients/mmj/mmj_kockup.png",
+        behance: "https://www.behance.net/gallery/214093351/MMJ-E-commerce-website",
+      },
+      {
+        client: "MMJ",
+        title: "Mukund Maid Jewellers — Branding & Identity",
+        summary: "Strategic branding and logo design for a legacy jewellery brand.",
+        services: ["Branding", "Logo Design", "Visual Identity"],
+        image: "/images/clients/mmj/mmj2.webp",
+        behance: "https://www.behance.net/gallery/223917427/MMJ-Strategic-Branding-Identity-Design",
+      },
+    ],
+  },
+  {
     slug: "ngo",
     name: "NGO",
     blurb: "Mission-led organisations that need warm, credible identities.",
@@ -143,8 +187,9 @@ export const industries = [
         title: "Sahayata NGO — Branding & Logo",
         summary: "A compassionate brand identity for a grassroots community NGO.",
         services: ["Branding", "Logo Design", "Brand Guidelines"],
-        image: "/images/clients/sahayata/sahayata.webp",
-        behance: null,
+        image: "/images/clients/sahayata/web-cover.jpg",
+        behance:
+          "https://www.behance.net/gallery/259403607/Sahayata-Foundation-NGO-Logo-Brand-Identity",
       },
     ],
   },

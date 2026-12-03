@@ -97,6 +97,14 @@ export function validateContactForm(fields) {
     errors.mobile_number = "Please enter a valid phone number.";
   }
 
+  if (!fields.industry || !String(fields.industry).trim()) {
+    errors.industry = "Please select your industry.";
+  }
+
+  if (!fields.service || !String(fields.service).trim()) {
+    errors.service = "Please select the service you need.";
+  }
+
   return {
     valid: Object.keys(errors).length === 0,
     errors,

@@ -14,8 +14,65 @@ const initialForm = {
   company_name: "",
   user_email: "",
   mobile_number: "",
+  industry: "",
+  service: "",
   message: "",
 };
+
+const INDUSTRY_OPTIONS = [
+  "EV & Mobility",
+  "Modular & Interiors",
+  "Real Estate",
+  "Fashion & Lifestyle",
+  "Jewellery",
+  "NGO",
+  "E-commerce & Retail",
+  "Healthcare",
+  "Education",
+  "Technology & SaaS",
+  "Other",
+];
+
+const SERVICE_OPTIONS = [
+  "Performance Marketing",
+  "Website Design & Development",
+  "Custom Software / Web App",
+  "UI/UX Design",
+  "Branding & Logo Design",
+  "Social Media & Creatives",
+  "SEO",
+  "Other",
+];
+
+function SelectField({ label, name, value, onChange, error, options, placeholder }) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <label htmlFor={name} className="text-sm font-medium text-neutral-900">
+        {label}
+      </label>
+      <select
+        id={name}
+        name={name}
+        value={value}
+        onChange={onChange}
+        required
+        className={`w-full rounded-xl border bg-white px-4 py-3.5 text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary ${
+          value ? "text-neutral-900" : "text-neutral-400"
+        } ${error ? "border-red-400" : "border-neutral-200 hover:border-neutral-300"}`}
+      >
+        <option value="" disabled>
+          {placeholder}
+        </option>
+        {options.map((o) => (
+          <option key={o} value={o} className="text-neutral-900">
+            {o}
+          </option>
+        ))}
+      </select>
+      {error && <p className="text-xs text-red-500 mt-0.5">{error}</p>}
+    </div>
+  );
+}
 
 export default function ContactForm() {
   const [form, setForm] = useState(initialForm);
@@ -194,6 +251,27 @@ export default function ContactForm() {
                     error={errors.mobile_number}
                     required
                     className="[&_input]:rounded-xl [&_input]:py-3.5 [&_input]:border-neutral-200 [&_label]:text-neutral-900"
+                  />
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <SelectField
+                    label="Industry you are from"
+                    name="industry"
+                    value={form.industry}
+                    onChange={handleChange}
+                    error={errors.industry}
+                    options={INDUSTRY_OPTIONS}
+                    placeholder="Select your industry"
+                  />
+                  <SelectField
+                    label="Service requirement"
+                    name="service"
+                    value={form.service}
+                    onChange={handleChange}
+                    error={errors.service}
+                    options={SERVICE_OPTIONS}
+                    placeholder="What do you need?"
                   />
                 </div>
 

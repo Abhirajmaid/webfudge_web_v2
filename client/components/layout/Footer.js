@@ -3,7 +3,6 @@ import Image from "next/image";
 import { Icon } from "@iconify/react";
 import Section from "@/components/layout/Section";
 import Container from "@/components/layout/Container";
-import Button from "@/components/ui/Button";
 import {
   SITE_NAME,
   SERVICES_MENU,
@@ -143,11 +142,6 @@ export default function Footer() {
                 We design and build scalable digital products that support
                 complex workflows and business-critical systems.
               </p>
-              <div className="mt-4 md:mt-6">
-                <Button href="/contact" variant="primary" size="md">
-                  Company Deck
-                </Button>
-              </div>
             </div>
 
             {/* Column 2 — Services */}

@@ -22,6 +22,8 @@ export async function POST(request) {
       company_name: body.company_name ?? body.company ?? "",
       user_email: body.user_email ?? body.email ?? "",
       mobile_number: body.mobile_number ?? body.phone ?? "",
+      industry: body.industry ?? "",
+      service: body.service ?? "",
       message: body.message ?? "",
     };
 
@@ -36,6 +38,8 @@ export async function POST(request) {
       email: String(fields.user_email).trim(),
       company: String(fields.company_name).trim(),
       mobile: String(fields.mobile_number).trim(),
+      industry: String(fields.industry).trim(),
+      service: String(fields.service).trim(),
       message: String(fields.message).trim() || "(No message provided)",
     };
 

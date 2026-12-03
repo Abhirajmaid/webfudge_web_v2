@@ -5,9 +5,9 @@ export const clients = [
         title: "Avisa Decor Performance Marketing",
         fav: true,
         link: "https://www.behance.net/gallery/259150841/Avisa-Decor-Performance-Marketing-Ad-Creatives",
-        img_url: "/images/clients/avisa/cover.jpg",
+        img_url: "/images/clients/avisa/web-cover.jpg",
         project_imgs: [],
-        short_des: "Full-funnel Meta campaigns for Avisa Decor, a Pune furniture brand — 291 leads and 1.5M people reached, with leads as low as ₹75.",
+        short_des: "Full-funnel Meta campaigns for Avisa Decor, a Pune furniture brand — 1.5M people reached at a ₹2.09 CPM, with leads as low as ₹75.",
         services_offered: [
             "Performance Marketing",
             "Lead Generation",
@@ -16,8 +16,8 @@ export const clients = [
             "Retargeting",
         ],
         key_highlights: [
-            "291 leads generated through Meta lead forms (Aug–Nov 2026)",
-            "1.5M people reached across Pune from 4.8M impressions",
+            "₹2.09 CPM on awareness reels, reaching 1.5M people across Pune",
+            "Lead-gen campaigns at ₹77 and ₹121 per lead",
             "Retargeting delivered leads at ₹75, about 38% cheaper than cold lead-gen",
         ],
         introduction: "Avisa Decor needed a steady flow of qualified furniture enquiries in Pune, from a considered purchase with a long decision cycle.",
@@ -180,7 +180,7 @@ export const clients = [
         title: "Shambhala Performance Marketing",
         fav: true,
         link: "https://www.behance.net/gallery/250085895/Shambhala-Performance-Marketing?share=1",
-        img_url: "/images/clients/shambhala/1.png",
+        img_url: "/images/clients/shambhala/web-cover.jpg",
         project_imgs: [],
         short_des: "Performance marketing for Shambhala - paid campaigns, structured testing, and measurable growth.",
         services_offered: [
@@ -313,7 +313,7 @@ export const clients = [
     },
     {
         id: 5,
-        industry: "other",
+        industry: "jewellery",
         title: "Mukund Maid Jewellers Website",
         fav: true,
         link: "https://www.behance.net/gallery/214093351/MMJ-E-commerce-website",
@@ -345,7 +345,7 @@ export const clients = [
     },
     {
         id: 51,
-        industry: "other",
+        industry: "jewellery",
         title: "Branding and Logo Design for Mukund Maid Jewellers",
         link: "https://www.behance.net/gallery/223917427/MMJ-Strategic-Branding-Identity-Design",
         img_url: "/images/clients/mmj/mmj2.webp",
@@ -380,7 +380,8 @@ export const clients = [
         id: 6,
         industry: "ngo",
         title: "Branding and Logo Design for Sahayata NGO",
-        img_url: "/images/clients/sahayata/sahayata.webp",
+        link: "https://www.behance.net/gallery/259403607/Sahayata-Foundation-NGO-Logo-Brand-Identity",
+        img_url: "/images/clients/sahayata/web-cover.jpg",
         project_imgs: [
             "/images/clients/sahayata/1.png",
         ],
@@ -409,7 +410,8 @@ export const clients = [
         industry: "ev",
         title: "XSOS Logo",
         fav: true,
-        img_url: "/images/clients/xsos/Frame 19.webp",
+        link: "https://www.behance.net/gallery/259403755/XSOS-Summit-on-Summits-Logo-Event-Brand-Identity",
+        img_url: "/images/clients/xsos/web-cover.jpg",
         project_imgs: [
             "/images/clients/xsos/logo_mark.png",
             "/images/clients/xsos/logo_white.png",
@@ -521,7 +523,8 @@ export const clients = [
         industry: "other",
         title: "Pratik Agrawal Logo and Branding",
         fav: true,
-        img_url: "https://res.cloudinary.com/doguvqxgl/image/upload/v1765044417/PA/Frame_29_fv8toy.png",
+        link: "https://www.behance.net/gallery/259403717/Pratik-Agrawal-Law-Firm-Logo-Brand-Identity",
+        img_url: "/images/clients/pratik/web-cover.jpg",
         project_imgs: [
             "https://res.cloudinary.com/doguvqxgl/image/upload/v1765042215/PA/dark_front_rsftvo.jpg",
             "https://res.cloudinary.com/doguvqxgl/image/upload/v1765043077/PA/121cadd8-1b2b-42ba-9cb9-4494449f357b.png",
@@ -557,5 +560,6 @@ export const INDUSTRY_LABELS = {
     "real-estate": "Real Estate",
     fashion: "Fashion & Lifestyle",
     ngo: "NGO",
+    jewellery: "Jewellery",
     other: "Other",
 };

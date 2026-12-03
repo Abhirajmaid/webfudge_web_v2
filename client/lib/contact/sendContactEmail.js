@@ -1,9 +1,9 @@
 import { Resend } from "resend";
 
 /**
- * @param {{ name: string, email: string, company: string, mobile: string, message: string }} payload
+ * @param {{ name: string, email: string, company: string, mobile: string, industry: string, service: string, message: string }} payload
  */
-export async function sendContactEmail({ name, email, company, mobile, message }) {
+export async function sendContactEmail({ name, email, company, mobile, industry, service, message }) {
   const key = process.env.RESEND_API_KEY;
   const from = process.env.RESEND_FROM_EMAIL;
   const to = process.env.CONTACT_EMAIL || "contact@webfudge.in";
@@ -21,6 +21,8 @@ export async function sendContactEmail({ name, email, company, mobile, message }
     <p><strong>Email:</strong> ${escapeHtml(email)}</p>
     <p><strong>Company:</strong> ${escapeHtml(company || "—")}</p>
     <p><strong>Phone:</strong> ${escapeHtml(mobile || "—")}</p>
+    <p><strong>Industry:</strong> ${escapeHtml(industry || "—")}</p>
+    <p><strong>Service required:</strong> ${escapeHtml(service || "—")}</p>
     <p><strong>Message:</strong></p>
     <p>${escapeHtml(message).replace(/\n/g, "<br/>")}</p>
   `;

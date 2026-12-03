@@ -65,9 +65,10 @@ export default function PageHeaderDark({
   ctaText = null,
   ctaHref = null,
   rightGraphic,
+  heightClass = "h-[80vh]",
 }) {
   return (
-    <header className="relative w-full bg-black text-white overflow-hidden h-[80vh] flex justify-center items-center">
+    <header className={`relative w-full bg-black text-white overflow-hidden ${heightClass} flex justify-center items-center`}>
       <Container className="relative z-10 pt-28 pb-16 lg:pt-36 lg:pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left: copy + CTA */}

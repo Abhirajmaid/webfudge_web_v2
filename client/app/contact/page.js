@@ -17,6 +17,7 @@ export default function ContactPage() {
       <PageHeaderDark
         titleLine1="Let's start a"
         titleLine2="conversation"
+        heightClass="h-[64vh]"
         tagline="We'd love to hear about your project. Fill out the form below and we'll get back to you within one business day."
       />
       <ContactForm />

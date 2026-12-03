@@ -111,7 +111,7 @@ export default function IndustriesBrowser() {
               </div>
               <div className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2 xl:grid-cols-3">
                 {industry.projects.map((p) => (
-                  <ProjectCard key={p.client} project={p} />
+                  <ProjectCard key={p.title} project={p} />
                 ))}
               </div>
             </section>
